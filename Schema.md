@@ -128,6 +128,7 @@
 | `id`            | bigint        | not null, primary key |
 | `friender_id`   | bigint        | indexed, not null     |
 | `friendee_id`   | bigint        | indexed, not null     |
+| `status`        | string        | indexed, not null     |
 | `created_at`    | datetime      | not null              |
 | `updated_at`    | datetime      | not null              |
 
