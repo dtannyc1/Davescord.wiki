@@ -79,6 +79,33 @@
 + ``messages`` belongs_to ``author``
 + ``messages`` belongs_to ``channel``
 
+## ``private_chats``
+
+| **column name** | **data type** | **details**           |
+|-----------------|---------------|-----------------------|
+| `id`            | bigint        | not null, primary key |
+| `user_1_id`     | bigint        | indexed, not null     |
+| `user_2_id`     | bigint        | indexed, not null     |
+| `created_at`    | datetime      | not null              |
+| `updated_at`    | datetime      | not null              |
+
+``private_chats`` belongs_to ``user_1``
+``private_chats`` belongs_to ``user_2``
+
+## ``private_messages`` 
+
+| **column name**   | **data type** | **details**           |
+|-------------------|---------------|-----------------------|
+| `id`              | bigint        | not null, primary key |
+| `author_id`       | bigint        | indexed, not null     |
+| `private_chat_id` | bigint        | indexed, not null     |
+| `body`            | string        |                       |
+| `created_at`      | datetime      | not null              |
+| `updated_at`      | datetime      | not null              |
+
++ ``private_messages`` belongs_to ``author``
++ ``private_messages`` belongs_to ``private_chat``
+
 # Join Tables 
 
 ## ``subscriptions``
@@ -93,3 +120,17 @@
 
 + ``subscriptions`` belongs_to ``subscriber``
 + ``subscriptions`` belongs_to ``server``
+
+## ``friends``
+
+| **column name** | **data type** | **details**           |
+|-----------------|---------------|-----------------------|
+| `id`            | bigint        | not null, primary key |
+| `friender_id`   | bigint        | indexed, not null     |
+| `friendee_id`   | bigint        | indexed, not null     |
+| `created_at`    | datetime      | not null              |
+| `updated_at`    | datetime      | not null              |
+
++ index on [``friender_id``, ``friendee_id``], unique
++ ``friends`` belongs_to ``friender``
++ ``friends`` has_one ``friendee``
