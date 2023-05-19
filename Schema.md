@@ -64,3 +64,32 @@
 + ``channels`` has_many ``messages``
 + ``channels`` belongs_to ``category``
 + ``channels`` has_one ``server`` (through ``category``)
+
+## ``messages`` 
+
+| **column name** | **data type** | **details**           |
+|-----------------|---------------|-----------------------|
+| `id`            | bigint        | not null, primary key |
+| `author_id`     | bigint        | indexed, not null     |
+| `channel_id`    | bigint        | indexed, not null     |
+| `body`          | string        |                       |
+| `created_at`    | datetime      | not null              |
+| `updated_at`    | datetime      | not null              |
+
++ ``messages`` belongs_to ``author``
++ ``messages`` belongs_to ``channel``
+
+# Join Tables 
+
+## ``subscriptions``
+
+| **column name** | **data type** | **details**           |
+|-----------------|---------------|-----------------------|
+| `id`            | bigint        | not null, primary key |
+| `subscriber_id` | bigint        | indexed, not null     |
+| `server_id`     | bigint        | indexed, not null     |
+| `created_at`    | datetime      | not null              |
+| `updated_at`    | datetime      | not null              |
+
++ ``subscriptions`` belongs_to ``subscriber``
++ ``subscriptions`` belongs_to ``server``
