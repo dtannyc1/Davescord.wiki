@@ -30,6 +30,18 @@
 + Users will be able to invite users to be their friends 
 + Users can accept or deny friend requests
 
-### 7. Private Messages (2 days)
+### 7. Production README (0.5 days)
+
++ The production README will be finalized
+
+### Bonus: Private Messages (2 days)
 
 + Users will be able to send messages to friends via WebSocket
+
+### Bonus: Online status via WebSocket? (1 day)
+
++ Users will have a status indicating if they're online
+
+### Bonus: Video chatting with friends (4 days)
+
++ Because the instructors wouldn't let me do Twitch
