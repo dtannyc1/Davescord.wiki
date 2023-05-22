@@ -4,8 +4,10 @@
     chirps: hi
   }, 
   ui: {
-    test: 2
+   loading: false,
+   modal: false
   }, 
+  errors: {},
   session: {
     currentUserId: 2
   }
