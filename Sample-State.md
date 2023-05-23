@@ -6,13 +6,15 @@
                 id: 1,
                 username: "Luke",
                 email: "luke@skywalker.com",
-                profilePicture: "https://upload.wikimedia.org/wikipedia/en/b/b1/Luke_Skywalker_in_Return_of_the_Jedi_and_The_Last_Jedi.jpg"
+                profilePicture: "https://upload.wikimedia.org/wikipedia/en/b/b1/Luke_Skywalker_in_Return_of_the_Jedi_and_The_Last_Jedi.jpg",
+                status: "online"
             },
             2: {
                 id: 2,
                 username: "Vader",
                 email: "vader@skywalker.com",
-                profilePicture: "https://upload.wikimedia.org/wikipedia/en/f/f7/Darth_Vader.png"
+                profilePicture: "https://upload.wikimedia.org/wikipedia/en/f/f7/Darth_Vader.png",
+                status: "online"
             }
         },
         servers: {
