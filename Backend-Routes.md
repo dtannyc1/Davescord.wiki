@@ -43,8 +43,22 @@
 ### `messages` 
 
 + `GET /api/channels/:channelId/messages` for index of messages for a channel `#index`
-+ `GET /api/channels/:channelId/messages/:messageId` for a specific server's information `#show`
-+ `POST /api/channels/:channelId/messages` to create a new message`#create`
-+ `PATCH /api/channels/:channelId/messages/:messageId` to update an existing message`#update`
++ `POST /api/channels/:channelId/messages` to create a new message `#create`
++ `PATCH /api/channels/:channelId/messages/:messageId` to update an existing message `#update`
 + `DELETE /api/channels/:channelId/messages/:messageId` to delete an existing message `#destroy`
+
+### `private_chats`
+
++ `GET /api/privateChats` for index of private conversations `#index`
++ `POST /api/privateChats` to create a new private conversation `#create`
++ `PATCH /api/privateChats/:privateChatId` to update an existing private conversation `#update`
++ `DELETE /api/privateChats/:privateChatId` to delete an existing private conversation `#destroy`
+
+### `private_messages` 
+
++ `GET /api/privateChats/:privateChatId/privateMessages` for index of messages for a private chat `#index`
++ `POST /api/privateChats/:privateChatId/privateMessages` to create a new private message `#create`
++ `PATCH /api/privateChats/:privateChatId/privateMessages/:privateMessageId` to update an existing private message `#update`
++ `DELETE /api/privateChats/:privateChatId/privateMessages/:privateMessageId` to delete an existing private message `#destroy`
+
 
