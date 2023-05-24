@@ -1,16 +1,16 @@
 ## HTML
 
-`GET /` for splash page
++ `GET /` for splash page
 
 ## API
 
 ### `users`
 
 + `GET /api/users` for index of users `#index`
-+ `GET /api/users/:id` for a specific user's information `#show`
++ `GET /api/users/:userId` for a specific user's information `#show`
 + `POST /api/users` to create a new user `#create`
-+ `PATCH /api/users/:id` to update an existing user's information `#update`
-+ `DELETE /api/users/:id` to delete an existing user `#destroy`
++ `PATCH /api/users/:userId` to update an existing user's information `#update`
++ `DELETE /api/users/:userId` to delete an existing user `#destroy`
 
 ### `session`
 
@@ -21,7 +21,30 @@
 ### `servers`
 
 + `GET /api/servers` for index of servers for the logged in user `#index`
-+ `GET /api/servers/:id` for a specific server's information `#show`
++ `GET /api/servers/:serverId` for a specific server's information `#show`
 + `POST /api/servers` to create a new server `#create`
-+ `PATCH /api/servers/:id` to update an existing server `#update`
-+ `DELETE /api/servers/:id` to delete an existing server `#destroy`
++ `PATCH /api/servers/:serverId` to update an existing server `#update`
++ `DELETE /api/servers/:serverId` to delete an existing server `#destroy`
+
+### `categories`
+
++ `GET /api/categories` for index of categories for a server `#index`
++ `POST /api/categories` to create a new category `#create`
++ `PATCH /api/categories/:categoryId` to update an existing category `#update`
++ `DELETE /api/categories/:categoryId` to delete an existing category `#destroy`
+
+### `channels`
+
++ `GET /api/channels` for index of channels `#index`
++ `POST /api/channels` to create a new channel `#create`
++ `PATCH /api/channels/:channelId` to update an existing channel `#update`
++ `DELETE /api/channels/:channelId` to delete an existing channel `#destroy`
+
+### `messages` 
+
++ `GET /api/channels/:channelId/messages` for index of messages for a channel `#index`
++ `GET /api/channels/:channelId/messages/:messageId` for a specific server's information `#show`
++ `POST /api/channels/:channelId/messages` to create a new message`#create`
++ `PATCH /api/channels/:channelId/messages/:messageId` to update an existing message`#update`
++ `DELETE /api/channels/:channelId/messages/:messageId` to delete an existing message `#destroy`
+
