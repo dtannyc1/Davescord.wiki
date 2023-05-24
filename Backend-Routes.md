@@ -61,4 +61,16 @@
 + `PATCH /api/privateChats/:privateChatId/privateMessages/:privateMessageId` to update an existing private message `#update`
 + `DELETE /api/privateChats/:privateChatId/privateMessages/:privateMessageId` to delete an existing private message `#destroy`
 
+### `subscriptions`
+
++ `GET /api/subscriptions` for index of subscriptions for the logged in user `#index`
++ `POST /api/subscriptions` to create a new subscription `#create`
++ `DELETE /api/subscriptions/:subscriptionId` to destroy an existing subscription `#destroy`
+
+### `friends`
+
++ `GET /api/friends` for index of friends for the logged in user `#index`
++ `POST /api/friends` to create a new friend request `#create`
++ `PATCH /api/friends/:friendId` to update a friend request status `#update`
++ `DELETE /api/friends/:friendId` to delete a friend `#destroy`
 
