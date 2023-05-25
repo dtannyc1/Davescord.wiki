@@ -29,27 +29,14 @@
 | `id`            | bigint        | not null, primary key |
 | `server_name`   | string        | indexed, not null     |
 | `owner_id`      | bigint        | indexed, not null     |
+| `server_image`  | string        |                       |
 | `created_at`    | datetime      | not null              |
 | `updated_at`    | datetime      | not null              |
 
 + ``servers`` belongs_to ``owner``
-+ ``servers`` has_many ``categories``
-+ ``servers`` has_many ``channels`` (through ``categories``)
++ ``servers`` has_many ``channels`` 
 + ``servers`` has_many ``subscriptions``
 + ``servers`` has_many ``subscribers`` (through ``subscriptions``)
-
-## ``categories``
-
-| **column name** | **data type** | **details**           |
-|-----------------|---------------|-----------------------|
-| `id`            | bigint        | not null, primary key |
-| `category_name` | string        |                       |
-| `server_id`     | bigint        | indexed, not null     |
-| `created_at`    | datetime      | not null              |
-| `updated_at`    | datetime      | not null              |
-
-+ ``categories`` has_many ``channels``
-+ ``categories`` belong_to ``server``
 
 ## ``channels``
 
@@ -57,13 +44,14 @@
 |-----------------|---------------|-----------------------|
 | `id`            | bigint        | not null, primary key |
 | `channel_name`  | string        | not null              |
-| `category_id`   | bigint        | indexed, not null     |
+| `server_id`     | bigint        | indexed, not null     |
+| `category_name` | string        | indexed               |
+| `description`   | string        |                       |
 | `created_at`    | datetime      | not null              |
 | `updated_at`    | datetime      | not null              |
 
 + ``channels`` has_many ``messages``
-+ ``channels`` belongs_to ``category``
-+ ``channels`` has_one ``server`` (through ``category``)
++ ``channels`` belongs_to ``server``
 
 ## ``messages`` 
 
@@ -118,6 +106,7 @@
 | `created_at`    | datetime      | not null              |
 | `updated_at`    | datetime      | not null              |
 
++ index on [``subscriber_id``, ``server_id``], unique
 + ``subscriptions`` belongs_to ``subscriber``
 + ``subscriptions`` belongs_to ``server``
 
