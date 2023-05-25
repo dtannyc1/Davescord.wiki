@@ -109,13 +109,28 @@
                 serverId: 1
             }
         },
-        friends: {}
+        friends: {
+          1: {
+             id: 1,
+             frienderId: 1,
+             friendeeId: 2
+          }
+        }
     },
     ui: {
      loading: false,
      modal: false
     },
-    errors: {},
+    errors: {
+     1: {
+       id: 1,
+       message: "Username can't be blank"
+     },
+     2: {
+       id: 2,
+       message: "Password must be at least 30 characters long"
+     }
+    },
     session: {
       currentUserId: 2
     }
