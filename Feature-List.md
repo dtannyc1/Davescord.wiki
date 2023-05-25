@@ -17,9 +17,9 @@ Davescord is a site where users can create channels within online servers to cha
 + Users will be able to subscribe to servers 
 + Subscribed servers will be displayed on the left side when users are logged in 
 
-### 4. Category and Channel Creation (CRUD) (2 days)
+### 4. Channel Creation (CRUD) (2 days)
 
-+ Owners of servers will be able to edit the categories and channels displayed to subscribers 
++ Owners of servers will be able to edit the channels displayed to subscribers 
 
 ### 5. Live Messages in Channels via WebSocket (CRUD) (4 days)
 
