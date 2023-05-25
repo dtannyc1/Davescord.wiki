@@ -9,8 +9,6 @@
 + `GET /api/users` for index of users `#index`
 + `GET /api/users/:userId` for a specific user's information `#show`
 + `POST /api/users` to create a new user `#create`
-+ `PATCH /api/users/:userId` to update an existing user's information `#update`
-+ `DELETE /api/users/:userId` to delete an existing user `#destroy`
 
 ### `session`
 
@@ -26,13 +24,6 @@
 + `PATCH /api/servers/:serverId` to update an existing server `#update`
 + `DELETE /api/servers/:serverId` to delete an existing server `#destroy`
 
-### `categories`
-
-+ `GET /api/categories` for index of categories for a server `#index`
-+ `POST /api/categories` to create a new category `#create`
-+ `PATCH /api/categories/:categoryId` to update an existing category `#update`
-+ `DELETE /api/categories/:categoryId` to delete an existing category `#destroy`
-
 ### `channels`
 
 + `GET /api/channels` for index of channels `#index`
@@ -44,8 +35,8 @@
 
 + `GET /api/channels/:channelId/messages` for index of messages for a channel `#index`
 + `POST /api/channels/:channelId/messages` to create a new message `#create`
-+ `PATCH /api/channels/:channelId/messages/:messageId` to update an existing message `#update`
-+ `DELETE /api/channels/:channelId/messages/:messageId` to delete an existing message `#destroy`
++ `PATCH /api/messages/:messageId` to update an existing message `#update`
++ `DELETE /api/messages/:messageId` to delete an existing message `#destroy`
 
 ### `private_chats`
 
@@ -58,8 +49,8 @@
 
 + `GET /api/privateChats/:privateChatId/privateMessages` for index of messages for a private chat `#index`
 + `POST /api/privateChats/:privateChatId/privateMessages` to create a new private message `#create`
-+ `PATCH /api/privateChats/:privateChatId/privateMessages/:privateMessageId` to update an existing private message `#update`
-+ `DELETE /api/privateChats/:privateChatId/privateMessages/:privateMessageId` to delete an existing private message `#destroy`
++ `PATCH /api/privateMessages/:privateMessageId` to update an existing private message `#update`
++ `DELETE /api/privateMessages/:privateMessageId` to delete an existing private message `#destroy`
 
 ### `subscriptions`
 
