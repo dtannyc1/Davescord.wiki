@@ -6,7 +6,7 @@
 |-------------------|---------------|---------------------------|
 | `id`              | bigint        | not null, primary key     |
 | `username`        | string        | indexed, not null, unique |
-| `password_digest` | string        |                           |
+| `password_digest` | string        | not null                  |
 | `session_token`   | string        | indexed, not null, unique |
 | `email`           | string        | indexed, not null, unique |
 | `profile_picture` | string        |                           |
